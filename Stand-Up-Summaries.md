@@ -7,7 +7,7 @@ We will use this page to track summaries of each Stand-up Meeting we have done.
 Planning basic modules and approach we want to take for this project.  Identifying epic tasks, Jungle game logic, our implementation of said logic, DB design, all in nascent stages.
 
 
-**Standup Meeting 2: Wednesday the 18th **
+**Standup Meeting 2: Wednesday the 18th**
 
 Brian: Will start checking out Git branches, getting local ENV setup, begin writing JUnit tests to test Parker's Server side code
 
