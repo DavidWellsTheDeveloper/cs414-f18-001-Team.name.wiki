@@ -20,6 +20,7 @@ Dave: Working on UML diagrams, front end, checking out Git branches
 Tim: Starting to checkout git branches and get local instances of code up and running, JUnit tests
 
 **Standup Meeting 3: Monday the 23rd**
+
 Brian:
 
 Alex:
@@ -31,6 +32,7 @@ Dave:
 Tim:
 
 **Standup Meeting 4: Wednesday the 25th**
+
 Brian:
 
 Alex:
