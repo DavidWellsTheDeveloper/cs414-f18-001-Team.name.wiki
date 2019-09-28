@@ -18,3 +18,17 @@ Parker: Contiuning Server side code development and JUnit tests
 Dave: Working on UML diagrams, front end, checking out Git branches
 
 Tim: Starting to checkout git branches and get local instances of code up and running, JUnit tests
+
+**Standup Meeting 3: Monday the 23rd**
+Brian:
+Alex:
+Parker: Continued developing JUnit Testing for back end. Going to start planning for game logic and server integration
+Dave:
+Tim:
+
+**Standup Meeting 4: Wednesday the 25th**
+Brian:
+Alex:
+Parker: Worked on planning for game logic/server integration and data flow throughout project. Will work with Alex to start integrating the server and game logic.
+Dave:
+Tim:
