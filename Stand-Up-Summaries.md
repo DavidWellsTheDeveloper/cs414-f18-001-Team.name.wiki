@@ -42,3 +42,27 @@ Parker: Worked on planning for game logic/server integration and data flow throu
 Dave:
 
 Tim:
+
+**Standup Meeting 5: Saturday the 28th**
+
+Brian:
+
+Alex:
+
+Parker: 
+
+Dave:
+
+Tim:
+
+**Standup Meeting 6: Saturday the 29th**
+
+Brian: Preparing Deliverables and Practicing our Presentation
+
+Alex:
+
+Parker: 
+
+Dave:
+
+Tim:
