@@ -21,7 +21,7 @@ Tim: Starting to checkout git branches and get local instances of code up and ru
 
 **Standup Meeting 3: Monday the 23rd**
 
-Brian:
+Brian: Getting familiar with Parker's game logic and adding a few JUnit tests to increase our test coverage.
 
 Alex:
 
@@ -33,7 +33,7 @@ Tim:
 
 **Standup Meeting 4: Wednesday the 25th**
 
-Brian:
+Brian: Continuing my familiarization of Parker's backend code, starting to learn ReactJS so that I can help with front-end, but there is a long way to go for me in this regard.   
 
 Alex:
 
@@ -45,7 +45,7 @@ Tim:
 
 **Standup Meeting 5: Saturday the 28th**
 
-Brian:
+Brian: Completed a GameApp stand-alone game client to display the Jungle game without the need for a front-end or RESTful server, in the case that our front-end is not ready in time for the Presentation day.
 
 Alex:
 
