@@ -55,7 +55,7 @@ Dave:
 
 Tim:
 
-**Standup Meeting 6: Saturday the 29th**
+**Standup Meeting 6: Sunday the 29th**
 
 Brian: Preparing Deliverables and Practicing our Presentation
 
