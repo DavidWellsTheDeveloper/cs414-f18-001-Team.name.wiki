@@ -49,7 +49,7 @@ Brian: Completed a GameApp stand-alone game client to display the Jungle game wi
 
 Alex:
 
-Parker: 
+Parker: Worked with Alex and Dave to integrate back-end game logic with back-end server code and to get messaging between the client and server.
 
 Dave:
 
@@ -61,7 +61,7 @@ Brian: Preparing Deliverables and Practicing our Presentation
 
 Alex:
 
-Parker: 
+Parker: Worked with Alex and Dave to integrate client/server communication to play the game. Worked on deliverables for project 1.
 
 Dave:
 
