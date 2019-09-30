@@ -27,7 +27,7 @@ Alex:
 
 Parker: Continued developing JUnit Testing for back end. Going to start planning for game logic and server integration
 
-Dave:
+Dave: Explore using a front end framework, and migrate away from straight HTML.
 
 Tim: Got Jest framework started, created sanity test for front-end
 
@@ -39,7 +39,7 @@ Alex:
 
 Parker: Worked on planning for game logic/server integration and data flow throughout project. Will work with Alex to start integrating the server and game logic.
 
-Dave:
+Dave: Develop an attractive Front end css with pages handled by tabs.
 
 Tim: Continued work on implementation of Jest framework, but dependencies are causing issues.
 
@@ -51,7 +51,7 @@ Alex:
 
 Parker: Worked with Alex and Dave to integrate back-end game logic with back-end server code and to get messaging between the client and server.
 
-Dave:
+Dave: Manage state, transfers between parent and child components, begin creating a board component.
 
 Tim: Jest is fully set up, and tests for front-end are created. Issues reading css files properly. Provided some code for front-end development.
 
@@ -63,6 +63,6 @@ Alex:
 
 Parker: Worked with Alex and Dave to integrate client/server communication to play the game. Worked on deliverables for project 1.
 
-Dave:
+Dave: Make post requests from the server. Make sure integration goes smoothly.
 
 Tim: Attempted to fix issue with css files.
