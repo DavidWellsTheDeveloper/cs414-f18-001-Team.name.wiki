@@ -29,7 +29,7 @@ Parker: Continued developing JUnit Testing for back end. Going to start planning
 
 Dave:
 
-Tim:
+Tim: Got Jest framework started, created sanity test for front-end
 
 **Standup Meeting 4: Wednesday the 25th**
 
@@ -41,7 +41,7 @@ Parker: Worked on planning for game logic/server integration and data flow throu
 
 Dave:
 
-Tim:
+Tim: Continued work on implementation of Jest framework, but dependencies are causing issues.
 
 **Standup Meeting 5: Saturday the 28th**
 
@@ -53,7 +53,7 @@ Parker: Worked with Alex and Dave to integrate back-end game logic with back-end
 
 Dave:
 
-Tim:
+Tim: Jest is fully set up, and tests for front-end are created. Issues reading css files properly. Provided some code for front-end development.
 
 **Standup Meeting 6: Sunday the 29th**
 
@@ -65,4 +65,4 @@ Parker: Worked with Alex and Dave to integrate client/server communication to pl
 
 Dave:
 
-Tim:
+Tim: Attempted to fix issue with css files.
