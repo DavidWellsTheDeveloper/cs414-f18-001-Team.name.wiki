@@ -66,3 +66,17 @@ Parker: Worked with Alex and Dave to integrate client/server communication to pl
 Dave: Make post requests from the server. Make sure integration goes smoothly.
 
 Tim: Attempted to fix issue with css files.
+
+**Standup Meeting 7 Planning: Wednesday the 2nd**
+
+All: Begin planning user stories
+
+Parker: Planned for sprint 2 requirements and meeting with professor. Will continue planning specifics for sprint 2
+
+Dave: Consider front end user stories that will be required by the owner this sprint
+
+Tim:
+
+Brian: Organizing questions for product owner and postulating tools we can add to our development process.  Researching strategies for AI game integration and started the Proof-Of-Concept for testing of back-end RESTful services.
+
+Alex: Ask Product owner about databases: get the database tables set up, we need a master SQL script for creating the tables.
