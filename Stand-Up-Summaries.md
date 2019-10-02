@@ -75,7 +75,7 @@ Parker: Planned for sprint 2 requirements and meeting with professor. Will conti
 
 Dave: Consider front end user stories that will be required by the owner this sprint
 
-Tim:
+Tim: Complete testing as we go and focus on front-end tasks connected to priority epics; look into schema
 
 Brian: Organizing questions for product owner and postulating tools we can add to our development process.  Researching strategies for AI game integration and started the Proof-Of-Concept for testing of back-end RESTful services.
 
