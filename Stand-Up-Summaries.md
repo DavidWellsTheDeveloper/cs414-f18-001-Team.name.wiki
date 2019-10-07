@@ -80,3 +80,16 @@ Tim: Complete testing as we go and focus on front-end tasks connected to priorit
 Brian: Organizing questions for product owner and postulating tools we can add to our development process.  Researching strategies for AI game integration and started the Proof-Of-Concept for testing of back-end RESTful services.
 
 Alex: Ask Product owner about databases: get the database tables set up, we need a master SQL script for creating the tables.
+
+**Standup Meeting 8: Monday Oct. 7th**
+
+Parker: Planned for implementation of "locked game state" detection. Will continue developing it in to code.
+
+Dave: 
+
+Tim: 
+
+Brian: 
+
+Alex:
+
