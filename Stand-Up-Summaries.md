@@ -93,3 +93,15 @@ Brian:
 
 Alex:
 
+**Standup Meeting 9: Wednesday Oct. 9th**
+
+Parker: Implemented locked-state detection to back end game logic. Will being refactoring back-end game logic to simplify design and to ease in client info parsing.
+
+Dave: 
+
+Tim: 
+
+Brian: 
+
+Alex:
+
