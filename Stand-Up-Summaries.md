@@ -105,3 +105,26 @@ Brian:
 
 Alex:
 
+**Standup Meeting 9: Monday Oct. 14th**
+
+Parker: Refactored back end-game logic to maintain a more descriptive game state for easier client parsing. Will continue developing back-end tests.
+
+Dave: 
+
+Tim: 
+
+Brian: 
+
+Alex:
+
+**Standup Meeting 9: Wednesday Oct. 16th**
+
+Parker: Adapted back-end tests for new game state structure.
+
+Dave: 
+
+Tim: 
+
+Brian: 
+
+Alex:
