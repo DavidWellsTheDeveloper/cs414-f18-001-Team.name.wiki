@@ -68,3 +68,9 @@ Dave:
 Tim: 
 Brian: 
 Alex:
+**Standup Meeting 10: Saturday Oct. 19th**
+Parker:
+Dave: 
+Tim: 
+Brian: 
+Alex:
