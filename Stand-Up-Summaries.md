@@ -49,28 +49,28 @@ Parker: Planned for implementation of "locked game state" detection. Will contin
 Dave: 
 Tim: 
 Brian: 
-Alex:
+Alex: Created Sketch It! UML diagrams for GameServer package.
 **Standup Meeting 9: Wednesday Oct. 9th**
 Parker: Implemented locked-state detection to back end game logic. Will being refactoring back-end game logic to simplify design and to ease in client info parsing.
 Dave: 
 Tim:
 Brian: 
-Alex:
+Alex: Adjusted the logic in request to be less messy.
 **Standup Meeting 9: Monday Oct. 14th**
 Parker: Refactored back end-game logic to maintain a more descriptive game state for easier client parsing. Will continue developing back-end tests.
 Dave: 
 Tim: 
 Brian: 
-Alex:
+Alex: Refactoring server in progress, splitting Server into Server and Database classes.
 **Standup Meeting 9: Wednesday Oct. 16th**
 Parker: Adapted back-end tests for new game state structure.
 Dave: 
 Tim: 
 Brian: 
-Alex:
+Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
 Parker:
 Dave: 
 Tim: 
 Brian: 
-Alex:
+Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
