@@ -46,31 +46,37 @@ Brian: Organizing questions for product owner and postulating tools we can add t
 Alex: Ask Product owner about databases: get the database tables set up, we need a master SQL script for creating the tables.
 **Standup Meeting 8: Monday Oct. 7th**
 Parker: Planned for implementation of "locked game state" detection. Will continue developing it in to code.
-Dave: 
+Dave: Made front end board which successfully makes calls to the server. It's not pretty yet, but it works.
 Tim: 
 Brian: 
 Alex: Created Sketch It! UML diagrams for GameServer package.
 **Standup Meeting 9: Wednesday Oct. 9th**
 Parker: Implemented locked-state detection to back end game logic. Will being refactoring back-end game logic to simplify design and to ease in client info parsing.
-Dave: 
+Dave: Perform a general cleanup of React after a bit of mad pressure coding to prepare a functional demo.
 Tim:
 Brian: 
 Alex: Adjusted the logic in request to be less messy.
 **Standup Meeting 9: Monday Oct. 14th**
 Parker: Refactored back end-game logic to maintain a more descriptive game state for easier client parsing. Will continue developing back-end tests.
-Dave: 
+Dave: Debugged a PR that broke the App
 Tim: 
 Brian: 
 Alex: Refactoring server in progress, splitting Server into Server and Database classes.
 **Standup Meeting 9: Wednesday Oct. 16th**
 Parker: Adapted back-end tests for new game state structure.
-Dave: 
+Dave: Refactored the board into a "Square" component to isolate the logic of displaying each individual square, and hopefully is easier to read and maintain.
 Tim: 
 Brian: 
 Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
 Parker:
-Dave: 
+Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: 
 Brian: 
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
+**Standup Meeting 11: Monday Oct. 21th**
+Parker:
+Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
+Tim: 
+Brian: 
+Alex: 
