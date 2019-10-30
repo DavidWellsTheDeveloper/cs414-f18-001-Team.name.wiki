@@ -47,36 +47,48 @@ Alex: Ask Product owner about databases: get the database tables set up, we need
 **Standup Meeting 8: Monday Oct. 7th**
 Parker: Planned for implementation of "locked game state" detection. Will continue developing it in to code.
 Dave: Made front end board which successfully makes calls to the server. It's not pretty yet, but it works.
-Tim: 
+Tim: Worked on redundant json schemas. Shifted focus to Selenium.
 Brian: 
 Alex: Created Sketch It! UML diagrams for GameServer package.
 **Standup Meeting 9: Wednesday Oct. 9th**
 Parker: Implemented locked-state detection to back end game logic. Will being refactoring back-end game logic to simplify design and to ease in client info parsing.
 Dave: Perform a general cleanup of React after a bit of mad pressure coding to prepare a functional demo.
-Tim:
+Tim: Nearly completed selenium framework; css still needs to be able to be read.
 Brian: 
 Alex: Adjusted the logic in request to be less messy.
 **Standup Meeting 9: Monday Oct. 14th**
 Parker: Refactored back end-game logic to maintain a more descriptive game state for easier client parsing. Will continue developing back-end tests.
 Dave: Debugged a PR that broke the App
-Tim: 
+Tim: Created some tests for selenium. Began work on images necessary for playable game.
 Brian: 
 Alex: Refactoring server in progress, splitting Server into Server and Database classes.
 **Standup Meeting 9: Wednesday Oct. 16th**
 Parker: Adapted back-end tests for new game state structure.
 Dave: Refactored the board into a "Square" component to isolate the logic of displaying each individual square, and hopefully is easier to read and maintain.
-Tim: 
+Tim: Images are completed and being put into the system.
 Brian: 
 Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
 Parker:
 Dave: I was out of town this Saturday, and did not participate in stand up.
-Tim: 
+Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
 Brian: 
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
 **Standup Meeting 11: Monday Oct. 21th**
 Parker:
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
-Tim: 
+Tim: Did some troubleshooting for Selenium, shifted focus towards deliverables.
+Brian: 
+Alex: 
+**Standup Meeting 11: Monday Oct. 23rd**
+Parker:
+Dave: 
+Tim: No updates; other projects took up all my time Monday/Tuesday.
+Brian: 
+Alex: 
+**Standup Meeting 11: Monday Oct. 28th**
+Parker:
+Dave: 
+Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user stories.
 Brian: 
 Alex: 
