@@ -69,26 +69,28 @@ Tim: Images are completed and being put into the system.
 Brian: 
 Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
-Parker:
 Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
 Brian: 
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
 **Standup Meeting 11: Monday Oct. 21th**
-Parker:
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
 Tim: Did some troubleshooting for Selenium, shifted focus towards deliverables.
 Brian: 
 Alex: 
-**Standup Meeting 11: Monday Oct. 23rd**
-Parker:
-Dave: 
+**Standup Meeting 12: Wednesday Oct. 23rd**
+Dave: Also no updates, focusing on other courses, and crunch time at work.
 Tim: No updates; other projects took up all my time Monday/Tuesday.
 Brian: 
 Alex: 
-**Standup Meeting 11: Monday Oct. 28th**
-Parker:
-Dave: 
+**Standup Meeting 13: Monday Oct. 28th**
+Dave: Tried to resolve isses with MovePiece curl and response issues. Didn't make much progress
 Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user stories.
+Brian: 
+Alex: 
+**Standup Meeting 14: Monday Nov. 1st**
+Parker:
+Dave: Pair programmed with team. Focused with Alex on resolving request response consistency on invites MovePiece.
+Tim: 
 Brian: 
 Alex: 
