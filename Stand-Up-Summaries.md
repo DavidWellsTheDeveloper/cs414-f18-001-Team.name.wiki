@@ -48,35 +48,35 @@ Alex: Ask Product owner about databases: get the database tables set up, we need
 Parker: Planned for implementation of "locked game state" detection. Will continue developing it in to code.
 Dave: Made front end board which successfully makes calls to the server. It's not pretty yet, but it works.
 Tim: Worked on redundant json schemas. Shifted focus to Selenium.
-Brian: 
+Brian: Added more tests to RESTful JUnit tests and worked with Server backend code to further my understanding.
 Alex: Created Sketch It! UML diagrams for GameServer package.
 **Standup Meeting 9: Wednesday Oct. 9th**
 Parker: Implemented locked-state detection to back end game logic. Will being refactoring back-end game logic to simplify design and to ease in client info parsing.
 Dave: Perform a general cleanup of React after a bit of mad pressure coding to prepare a functional demo.
 Tim: Nearly completed selenium framework; css still needs to be able to be read.
-Brian: 
+Brian: More RESTful server tests, but not too much else to update.
 Alex: Adjusted the logic in request to be less messy.
 **Standup Meeting 9: Monday Oct. 14th**
 Parker: Refactored back end-game logic to maintain a more descriptive game state for easier client parsing. Will continue developing back-end tests.
 Dave: Debugged a PR that broke the App
 Tim: Created some tests for selenium. Began work on images necessary for playable game.
-Brian: 
+Brian: Finished RESTful JUnit tests for ViewGame, Login, Register User APIs
 Alex: Refactoring server in progress, splitting Server into Server and Database classes.
 **Standup Meeting 9: Wednesday Oct. 16th**
 Parker: Adapted back-end tests for new game state structure.
 Dave: Refactored the board into a "Square" component to isolate the logic of displaying each individual square, and hopefully is easier to read and maintain.
 Tim: Images are completed and being put into the system.
-Brian: 
+Brian: Added tests for Move Piece API, modified Server code to work with Cookies (work in progress)
 Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
 Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
-Brian: 
+Brian: Helped Form deliverables and get user stories for our epic tasks, added a few tests to backend GameLogic
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
 **Standup Meeting 11: Monday Oct. 21th**
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
 Tim: Did some troubleshooting for Selenium, shifted focus towards deliverables.
-Brian: 
+Brian: Added Extra http call support in RESTFul JUnit tests
 Alex: 
 **Standup Meeting 12: Wednesday Oct. 23rd**
 Dave: Also no updates, focusing on other courses, and crunch time at work.
@@ -86,11 +86,11 @@ Alex:
 **Standup Meeting 13: Monday Oct. 28th**
 Dave: Tried to resolve isses with MovePiece curl and response issues. Didn't make much progress
 Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user stories.
-Brian: 
+Brian: Helped Debug some front-end issues and continued adding tests to JUnit RESTful tests
 Alex: 
 **Standup Meeting 14: Monday Nov. 1st**
 Parker:
 Dave: Pair programmed with team. Focused with Alex on resolving request response consistency on invites MovePiece.
 Tim: 
-Brian: 
+Brian: Added new View User Games API to Server backend and added RESTful JUnit tests to test this API
 Alex: 
