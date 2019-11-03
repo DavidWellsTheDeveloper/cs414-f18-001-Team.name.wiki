@@ -15,25 +15,25 @@ Dave: Working on UML diagrams, front end, checking out Git branches
 Tim: Starting to checkout git branches and get local instances of code up and running, JUnit tests
 **Standup Meeting 3: Monday September 23rd**
 Brian: Getting familiar with Parker's game logic and adding a few JUnit tests to increase our test coverage.
-Alex:
+Alex: Planned out implementation of abstract Action class, removed OPTIONS request handler.
 Parker: Continued developing JUnit Testing for back end. Going to start planning for game logic and server integration
 Dave: Explore using a front end framework, and migrate away from straight HTML.
 Tim: Got Jest framework started, created sanity test for front-end
 **Standup Meeting 4: Wednesday September 25th**
 Brian: Continuing my familiarization of Parker's backend code, starting to learn ReactJS so that I can help with front-end, but there is a long way to go for me in this regard.   
-Alex:
+Alex: Implemented abstract Action class and concrete implementations for each action type.
 Parker: Worked on planning for game logic/server integration and data flow throughout project. Will work with Alex to start integrating the server and game logic.
 Dave: Develop an attractive Front end css with pages handled by tabs.
 Tim: Continued work on implementation of Jest framework, but dependencies are causing issues.
 **Standup Meeting 5: Saturday September 28th**
 Brian: Completed a GameApp stand-alone game client to display the Jungle game without the need for a front-end or RESTful server, in the case that our front-end is not ready in time for the Presentation day.
-Alex:
+Alex: Used generics to remove a nasty switch statement in the server logic. 
 Parker: Worked with Alex and Dave to integrate back-end game logic with back-end server code and to get messaging between the client and server.
 Dave: Manage state, transfers between parent and child components, begin creating a board component.
 Tim: Jest is fully set up, and tests for front-end are created. Issues reading css files properly. Provided some code for front-end development.
 **Standup Meeting 6: Sunday September 29th**
 Brian: Preparing Deliverables and Practicing our Presentation
-Alex:
+Alex: Request/Response objects fleshed out/created.
 Parker: Worked with Alex and Dave to integrate client/server communication to play the game. Worked on deliverables for project 1.
 Dave: Make post requests from the server. Make sure integration goes smoothly.
 Tim: Attempted to fix issue with css files.
@@ -67,7 +67,7 @@ Parker: Adapted back-end tests for new game state structure.
 Dave: Refactored the board into a "Square" component to isolate the logic of displaying each individual square, and hopefully is easier to read and maintain.
 Tim: Images are completed and being put into the system.
 Brian: Added tests for Move Piece API, modified Server code to work with Cookies (work in progress)
-Alex: Refactoring server in progress, splitting into separate classes, including Abstract class Action with individual concrete implementations of Action for each API call, and Request/Response classes.
+Alex: Refactoring server in progress, splitting into separate classes, including modifying the Abstract class Action and the individual concrete implementations of Action for each API call, and Request/Response classes.
 **Standup Meeting 10: Saturday Oct. 19th**
 Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
@@ -102,4 +102,4 @@ Alex: Pair programming with team, got database tables for Invites and Games up a
 Dave: Focus on deliverables, presentation, kanban board cleanup, finish or icebox any tasks in the backlog or in progress.
 Tim: Focused on deliverables with team.
 Brian: Focused on deliverables and Presentation Slides, dry run, re-generated the UML diagrams again.
-Alex: Focused on Deliverables. Last night I got persistent games working in the database. Now the user can accept an invite, which creates a game. The game is stored as a JSON-like string file in the database for persistent storage. Made CRC cards for GameServer package and the skeleton for a traceability link matrix.
+Alex: Focused on Deliverables. Last night I got persistent games working in the database. Now the user can accept an invite, which creates a game. The game is stored as a JSON-like string file in the database for persistent storage. Made CRC cards for GameServer package and the skeleton for a traceability link matrix. Worked with Tim to finish the traceability link matrix, and with the rest of the team to do dry runs of our presentation.
