@@ -73,7 +73,7 @@ Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
 Brian: Helped Form deliverables and get user stories for our epic tasks, added a few tests to backend GameLogic
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
-**Standup Meeting 11: Monday Oct. 21th**
+**Standup Meeting 11: Monday Oct. 21st**
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
 Tim: Did some troubleshooting for Selenium, shifted focus towards deliverables.
 Brian: Added Extra http call support in RESTFul JUnit tests
@@ -81,7 +81,7 @@ Alex:
 **Standup Meeting 12: Wednesday Oct. 23rd**
 Dave: Also no updates, focusing on other courses, and crunch time at work.
 Tim: No updates; other projects took up all my time Monday/Tuesday.
-Brian: 
+Brian: Not too much to update, did some planning on our future project strategy
 Alex: 
 **Standup Meeting 13: Monday Oct. 28th**
 Dave: Tried to resolve isses with MovePiece curl and response issues. Didn't make much progress
@@ -96,10 +96,10 @@ Alex:
 **Standup Meeting 15: Saturday Nov. 2nd**
 Dave: 
 Tim: Did team programming with client-side bug fixes, worked on deliverables.
-Brian: 
+Brian: Added new functionality to Accept Invite API, so that after accepting an invite a new game is created.  Re-generated the UML diagrams and made changes to Presentation slides.
 Alex: 
 **Standup Meeting 16: Saturday Nov. 3rd**
 Dave: 
 Tim: Focused on deliverables with team.
-Brian: 
+Brian: Focused on deliverables and Presentation Slides, dry run, re-generated the UML diagrams again.
 Alex: 
