@@ -94,12 +94,12 @@ Tim: Did team programming with server-side and client-side bug fixes.
 Brian: Added new View User Games API to Server backend and added RESTful JUnit tests to test this API
 Alex: 
 **Standup Meeting 15: Saturday Nov. 2nd**
-Dave: 
+Dave: Team Programming, persistent data handling for database integration
 Tim: Did team programming with client-side bug fixes, worked on deliverables.
 Brian: Added new functionality to Accept Invite API, so that after accepting an invite a new game is created.  Re-generated the UML diagrams and made changes to Presentation slides.
 Alex: 
-**Standup Meeting 16: Saturday Nov. 3rd**
-Dave: 
+**Standup Meeting 16: Sunday Nov. 3rd**
+Dave: Focus on deliverables, presentation, kanban board cleanup, finish or icebox any tasks in the backlog or in progress.
 Tim: Focused on deliverables with team.
 Brian: Focused on deliverables and Presentation Slides, dry run, re-generated the UML diagrams again.
 Alex: 
