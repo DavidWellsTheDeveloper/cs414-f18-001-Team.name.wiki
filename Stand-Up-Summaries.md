@@ -77,29 +77,29 @@ Alex: Got together as a group to work on the deliverables for this sprint, inclu
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
 Tim: Did some troubleshooting for Selenium, shifted focus towards deliverables.
 Brian: Added Extra http call support in RESTFul JUnit tests
-Alex: 
+Alex: Did not work much on the project, had other classes to work on.
 **Standup Meeting 12: Wednesday Oct. 23rd**
 Dave: Also no updates, focusing on other courses, and crunch time at work.
 Tim: No updates; other projects took up all my time Monday/Tuesday.
 Brian: Not too much to update, did some planning on our future project strategy
-Alex: 
+Alex: Did not work much on the project, had other classes to work on.
 **Standup Meeting 13: Monday Oct. 28th**
 Dave: Tried to resolve isses with MovePiece curl and response issues. Didn't make much progress
 Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user stories.
 Brian: Helped Debug some front-end issues and continued adding tests to JUnit RESTful tests
-Alex: 
+Alex: Out of town in Texas, visiting grandparents.
 **Standup Meeting 14: Monday Nov. 1st**
 Dave: Pair programmed with team. Focused with Alex on resolving request response consistency on invites MovePiece.
 Tim: Did team programming with server-side and client-side bug fixes.
 Brian: Added new View User Games API to Server backend and added RESTful JUnit tests to test this API
-Alex: 
+Alex: Pair programmed with Dave on invites, game responses and user authentication.
 **Standup Meeting 15: Saturday Nov. 2nd**
 Dave: Team Programming, persistent data handling for database integration
 Tim: Did team programming with client-side bug fixes, worked on deliverables.
 Brian: Added new functionality to Accept Invite API, so that after accepting an invite a new game is created.  Re-generated the UML diagrams and made changes to Presentation slides.
-Alex: 
+Alex: Pair programming with team, got database tables for Invites and Games up and running. Added a few new functions for parsing and formatting data, mostly related to the Database class.
 **Standup Meeting 16: Sunday Nov. 3rd**
 Dave: Focus on deliverables, presentation, kanban board cleanup, finish or icebox any tasks in the backlog or in progress.
 Tim: Focused on deliverables with team.
 Brian: Focused on deliverables and Presentation Slides, dry run, re-generated the UML diagrams again.
-Alex: 
+Alex: Focused on Deliverables. Last night I got persistent games working in the database. Now the user can accept an invite, which creates a game. The game is stored as a JSON-like string file in the database for persistent storage. Made CRC cards for GameServer package and the skeleton for a traceability link matrix.
