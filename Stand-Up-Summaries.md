@@ -97,7 +97,7 @@ Alex: Pair programmed with Dave on invites, game responses and user authenticati
 Dave: Team Programming, persistent data handling for database integration
 Tim: Did team programming with client-side bug fixes, worked on deliverables.
 Brian: Added new functionality to Accept Invite API, so that after accepting an invite a new game is created.  Re-generated the UML diagrams and made changes to Presentation slides.
-Alex: Pair programming with team, got database tables for Invites and Games up and running. Added a few new functions for parsing and formatting data, mostly related to the Database class.
+Alex: Pair programming with team, got database tables for Invites and Games up and running. Added a few new functions for parsing and formatting data, mostly related to the Database class. Added a diagram to the slides and a few other small things as well.
 **Standup Meeting 16: Sunday Nov. 3rd**
 Dave: Focus on deliverables, presentation, kanban board cleanup, finish or icebox any tasks in the backlog or in progress.
 Tim: Focused on deliverables with team.
