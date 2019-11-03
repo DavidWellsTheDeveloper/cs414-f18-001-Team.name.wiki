@@ -7,37 +7,37 @@ We will use this page to track summaries of each Stand-up Meeting we have done.
 |---|
 **Standup Meeting 1: Friday the 13th**
 Planning basic modules and approach we want to take for this project.  Identifying epic tasks, Jungle game logic, our implementation of said logic, DB design, all in nascent stages.
-**Standup Meeting 2: Wednesday the 18th**
+**Standup Meeting 2: Wednesday September 18th**
 Brian: Will start checking out Git branches, getting local ENV setup, begin writing JUnit tests to test Parker's Server side code
 Alex: Working on RESTful API Proof Of Concept, will eventually be used to receive / send the game requests from Client to Server
 Parker: Contiuning Server side code development and JUnit tests
 Dave: Working on UML diagrams, front end, checking out Git branches
 Tim: Starting to checkout git branches and get local instances of code up and running, JUnit tests
-**Standup Meeting 3: Monday the 23rd**
+**Standup Meeting 3: Monday September 23rd**
 Brian: Getting familiar with Parker's game logic and adding a few JUnit tests to increase our test coverage.
 Alex:
 Parker: Continued developing JUnit Testing for back end. Going to start planning for game logic and server integration
 Dave: Explore using a front end framework, and migrate away from straight HTML.
 Tim: Got Jest framework started, created sanity test for front-end
-**Standup Meeting 4: Wednesday the 25th**
+**Standup Meeting 4: Wednesday September 25th**
 Brian: Continuing my familiarization of Parker's backend code, starting to learn ReactJS so that I can help with front-end, but there is a long way to go for me in this regard.   
 Alex:
 Parker: Worked on planning for game logic/server integration and data flow throughout project. Will work with Alex to start integrating the server and game logic.
 Dave: Develop an attractive Front end css with pages handled by tabs.
 Tim: Continued work on implementation of Jest framework, but dependencies are causing issues.
-**Standup Meeting 5: Saturday the 28th**
+**Standup Meeting 5: Saturday September 28th**
 Brian: Completed a GameApp stand-alone game client to display the Jungle game without the need for a front-end or RESTful server, in the case that our front-end is not ready in time for the Presentation day.
 Alex:
 Parker: Worked with Alex and Dave to integrate back-end game logic with back-end server code and to get messaging between the client and server.
 Dave: Manage state, transfers between parent and child components, begin creating a board component.
 Tim: Jest is fully set up, and tests for front-end are created. Issues reading css files properly. Provided some code for front-end development.
-**Standup Meeting 6: Sunday the 29th**
+**Standup Meeting 6: Sunday September 29th**
 Brian: Preparing Deliverables and Practicing our Presentation
 Alex:
 Parker: Worked with Alex and Dave to integrate client/server communication to play the game. Worked on deliverables for project 1.
 Dave: Make post requests from the server. Make sure integration goes smoothly.
 Tim: Attempted to fix issue with css files.
-**Standup Meeting 7 Planning: Wednesday the 2nd**
+**Standup Meeting 7 Planning: Wednesday October 2nd**
 All: Begin planning user stories
 Parker: Planned for sprint 2 requirements and meeting with professor. Will continue planning specifics for sprint 2
 Dave: Consider front end user stories that will be required by the owner this sprint
