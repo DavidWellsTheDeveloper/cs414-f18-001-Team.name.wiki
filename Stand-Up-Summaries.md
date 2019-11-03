@@ -89,8 +89,17 @@ Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user s
 Brian: Helped Debug some front-end issues and continued adding tests to JUnit RESTful tests
 Alex: 
 **Standup Meeting 14: Monday Nov. 1st**
-Parker:
 Dave: Pair programmed with team. Focused with Alex on resolving request response consistency on invites MovePiece.
-Tim: 
+Tim: Did team programming with server-side and client-side bug fixes.
 Brian: Added new View User Games API to Server backend and added RESTful JUnit tests to test this API
+Alex: 
+**Standup Meeting 15: Saturday Nov. 2nd**
+Dave: 
+Tim: Did team programming with client-side bug fixes, worked on deliverables.
+Brian: 
+Alex: 
+**Standup Meeting 16: Saturday Nov. 3rd**
+Dave: 
+Tim: Focused on deliverables with team.
+Brian: 
 Alex: 
