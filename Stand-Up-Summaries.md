@@ -114,4 +114,4 @@ Alex: Focused on deliverables. Last night I got persistent games working in the 
 Dave: Cleaned up KanBan board in preparation of Sprint 3. Create sprint planning ceremony document in wiki. discussed prioritizing epics, tasks, and goals. Took screenshot of kanban.
 Tim: 
 Brian: 
-Alex: 
+Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tournaments and AI) that we felt were not realistic goals to accomplish this sprint. Kanban board is starting from scratch, Dave removed everything from the In Progress column, and we'll make sure this sprint to only work on stories that are in the column.
