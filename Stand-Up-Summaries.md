@@ -110,7 +110,7 @@ Alex: Focused on deliverables. Last night I got persistent games working in the 
 
 ## SPRINT 3
 
-### Sprint Planning Ceremony: Saturday Nov. 16th**
+**Sprint Planning Ceremony: Saturday Nov. 16th**
 Dave: Cleaned up KanBan board in preparation of Sprint 3. Create sprint planning ceremony document in wiki. discussed prioritizing epics, tasks, and goals. Took screenshot of kanban.
 Tim: 
 Brian: 
