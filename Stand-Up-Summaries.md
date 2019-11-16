@@ -71,7 +71,7 @@ Alex: Refactoring server in progress, splitting into separate classes, including
 **Standup Meeting 10: Saturday Oct. 19th**
 Dave: I was out of town this Saturday, and did not participate in stand up.
 Tim: Images have been put into the system. Selenium has broken, and troubleshooting is under way.
-Brian: Helped Form deliverables and get user stories for our epic tasks, added a few tests to backend GameLogic
+Brian: Helped Form deliverables and get user stories for our epic tasks, added a few tests to back end GameLogic
 Alex: Got together as a group to work on the deliverables for this sprint, including tasks for user stories, CRC diagrams, kanban boards, UML diagrams, traceability matrix, and email to PO to set up meeting.
 **Standup Meeting 11: Monday Oct. 21st**
 Dave: Reviewed deliverables for sprint 2, and begin modifying code base, and documentation to better conform to what is expected in our deliverables.
@@ -84,14 +84,14 @@ Tim: No updates; other projects took up all my time Monday/Tuesday.
 Brian: Not too much to update, did some planning on our future project strategy
 Alex: Did not work much on the project, had other classes to work on.
 **Standup Meeting 13: Monday Oct. 28th**
-Dave: Tried to resolve isses with MovePiece curl and response issues. Didn't make much progress
+Dave: Tried to resolve issues with MovePiece curl and response issues. Didn't make much progress
 Tim: Worked on deliverables. Focusing on updating wiki, kanban board, and user stories.
 Brian: Helped Debug some front-end issues and continued adding tests to JUnit RESTful tests
 Alex: Out of town in Texas, visiting grandparents.
 **Standup Meeting 14: Monday Nov. 1st**
 Dave: Pair programmed with team. Focused with Alex on resolving request response consistency on invites MovePiece.
 Tim: Did team programming with server-side and client-side bug fixes.
-Brian: Added new View User Games API to Server backend and added RESTful JUnit tests to test this API
+Brian: Added new View User Games API to Server back end and added RESTful JUnit tests to test this API
 Alex: Pair programmed with Dave on invites, game responses and user authentication.
 **Standup Meeting 15: Saturday Nov. 2nd**
 Dave: Team Programming, persistent data handling for database integration
@@ -102,4 +102,16 @@ Alex: Pair programming with team, got database tables for Invites and Games up a
 Dave: Focus on deliverables, presentation, kanban board cleanup, finish or icebox any tasks in the backlog or in progress.
 Tim: Focused on deliverables with team.
 Brian: Focused on deliverables and Presentation Slides, dry run, re-generated the UML diagrams again.
-Alex: Focused on Deliverables. Last night I got persistent games working in the database. Now the user can accept an invite, which creates a game. The game is stored as a JSON-like string file in the database for persistent storage. Made CRC cards for GameServer package and the skeleton for a traceability link matrix. Worked with Tim to finish the traceability link matrix, and with the rest of the team to do dry runs of our presentation.
+Alex: Focused on deliverables. Last night I got persistent games working in the database. Now the user can accept an invite, which creates a game. The game is stored as a JSON-like string file in the database for persistent storage. Made CRC cards for GameServer package and the skeleton for a tractability link matrix. Worked with Tim to finish the tractability link matrix, and with the rest of the team to do dry runs of our presentation.
+
+
+***
+
+
+## SPRINT 3
+
+### Sprint Planning Ceremony: Saturday Nov. 16th**
+Dave: Cleaned up KanBan board in preparation of Sprint 3. Create sprint planning ceremony document in wiki. discussed prioritizing epics, tasks, and goals. Took screenshot of kanban.
+Tim: 
+Brian: 
+Alex: 
