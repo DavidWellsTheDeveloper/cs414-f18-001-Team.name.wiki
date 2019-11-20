@@ -115,3 +115,9 @@ Dave: Cleaned up KanBan board in preparation of Sprint 3. Create sprint planning
 Tim: 
 Brian: 
 Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tournaments and AI) that we felt were not realistic goals to accomplish this sprint. Kanban board is starting from scratch, Dave removed everything from the In Progress column, and we'll make sure this sprint to only work on stories that are in the column.
+
+**Standup Meeting 18: Wednesday Nov. 20th**
+Dave: Discussed the possibility of implementing an Observer design pattern to update the client when the server changes.
+Tim: 
+Brian: 
+Alex: 
