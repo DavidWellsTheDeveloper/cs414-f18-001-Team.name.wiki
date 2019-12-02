@@ -121,3 +121,9 @@ Dave: Discussed the possibility of implementing an Observer design pattern to up
 Tim: 
 Brian: 
 Alex: 
+
+**Standup Meeting 19: Monday Dec. 2nd**
+Dave: Added images to instructions, Client Registration complete, Client support for multiple games.
+Tim: 
+Brian: 
+Alex: 
