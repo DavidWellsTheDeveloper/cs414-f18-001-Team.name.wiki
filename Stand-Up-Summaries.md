@@ -123,7 +123,7 @@ Brian:
 Alex: 
 
 **Standup Meeting 19: Monday Dec. 2nd**
-Dave: Added images to instructions, Client Registration complete, Client support for multiple games.
+Dave: Added images to instructions, Client Registration complete, Client support for multiple games. We still need unregister implementation, and bug fixes.
 Tim: 
 Brian: 
 Alex: 
