@@ -126,4 +126,10 @@ Alex:
 Dave: Added images to instructions, Client Registration complete, Client support for multiple games. We still need unregister implementation, and bug fixes.
 Tim: 
 Brian: 
-Alex: 
+Alex: Updated Terminal.java and Database.java with refactored code (split up methods, renamed variables, added additional error checking, moved methods from Database to Terminal). Started work on view match history API on server side.
+
+**Standup Meeting 20: Wednesday Dec. 4th**
+Dave:
+Time:
+Brian:
+Alex: Finished view game history on both server and client side. Match history now displays as a table in the History tab of the web app.
