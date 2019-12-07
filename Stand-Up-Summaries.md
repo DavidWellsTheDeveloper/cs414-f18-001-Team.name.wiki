@@ -118,18 +118,24 @@ Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tourname
 
 **Standup Meeting 18: Wednesday Nov. 20th**
 Dave: Discussed the possibility of implementing an Observer design pattern to update the client when the server changes.
-Tim: 
+Tim: Focused on top priorities for epic completion and cleaning up previous sprint.
 Brian: 
 Alex: 
 
 **Standup Meeting 19: Monday Dec. 2nd**
 Dave: Added images to instructions, Client Registration complete, Client support for multiple games. We still need unregister implementation, and bug fixes.
-Tim: 
+Tim: Took Kanban screenshot, began work on fixing multiple game logic bugs.
 Brian: 
 Alex: Updated Terminal.java and Database.java with refactored code (split up methods, renamed variables, added additional error checking, moved methods from Database to Terminal). Started work on view match history API on server side.
 
 **Standup Meeting 20: Wednesday Dec. 4th**
 Dave:
-Time:
+Tim: Finished fixing game logic bugs, adjusted html code and removed placeholders. Began work on deliverables.
 Brian:
 Alex: Finished view game history on both server and client side. Match history now displays as a table in the History tab of the web app.
+
+**Standup Meeting 21: Saturday Dec. 7th**
+Dave:
+Tim: Added some deliverables. Added forfeiting, a win message if the game is completed, replaced buttons with a compact dropdown menu, participated in pair programming.
+Brian:
+Alex:
