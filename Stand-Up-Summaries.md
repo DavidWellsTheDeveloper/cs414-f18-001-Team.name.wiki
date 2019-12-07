@@ -112,28 +112,24 @@ Alex: Focused on deliverables. Last night I got persistent games working in the 
 |---|
 **Sprint Planning Ceremony: Saturday Nov. 16th**
 Dave: Cleaned up KanBan board in preparation of Sprint 3. Create sprint planning ceremony document in wiki. discussed prioritizing epics, tasks, and goals. Took screenshot of kanban.
-Tim: 
-Brian: 
-Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tournaments and AI) that we felt were not realistic goals to accomplish this sprint. Kanban board is starting from scratch, Dave removed everything from the In Progress column, and we'll make sure this sprint to only work on stories that are in the column.
-
-**Standup Meeting 18: Wednesday Nov. 20th**
-Dave: Discussed the possibility of implementing an Observer design pattern to update the client when the server changes.
 Tim: Focused on top priorities for epic completion and cleaning up previous sprint.
 Brian: 
+Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tournaments and AI) that we felt were not realistic goals to accomplish this sprint. Kanban board is starting from scratch, Dave removed everything from the In Progress column, and we'll make sure this sprint to only work on stories that are in the column.
+**Standup Meeting 18: Wednesday Nov. 20th**
+Dave: Discussed the possibility of implementing an Observer design pattern to update the client when the server changes.
+Tim: Was forced to focus on other classes.
+Brian: 
 Alex: 
-
 **Standup Meeting 19: Monday Dec. 2nd**
 Dave: Added images to instructions, Client Registration complete, Client support for multiple games. We still need unregister implementation, and bug fixes.
 Tim: Took Kanban screenshot, began work on fixing multiple game logic bugs.
 Brian: 
 Alex: Updated Terminal.java and Database.java with refactored code (split up methods, renamed variables, added additional error checking, moved methods from Database to Terminal). Started work on view match history API on server side.
-
 **Standup Meeting 20: Wednesday Dec. 4th**
 Dave:
 Tim: Finished fixing game logic bugs, adjusted html code and removed placeholders. Began work on deliverables.
 Brian:
 Alex: Finished view game history on both server and client side. Match history now displays as a table in the History tab of the web app.
-
 **Standup Meeting 21: Saturday Dec. 7th**
 Dave:
 Tim: Added some deliverables. Added forfeiting, a win message if the game is completed, replaced buttons with a compact dropdown menu, participated in pair programming.
