@@ -119,7 +119,7 @@ Alex: Discussed prioritizing epics, tasks and goals. Removed two epics (tourname
 Dave: Discussed the possibility of implementing an Observer design pattern to update the client when the server changes.
 Tim: Was forced to focus on other classes.
 Brian: 
-Alex: 
+Alex: Had to work on other classes. Real-world work also bogged me down, have a deadline approaching.
 **Standup Meeting 19: Monday Dec. 2nd**
 Dave: Added images to instructions, Client Registration complete, Client support for multiple games. We still need unregister implementation, and bug fixes.
 Tim: Took Kanban screenshot, began work on fixing multiple game logic bugs.
@@ -134,7 +134,7 @@ Alex: Finished view game history on both server and client side. Match history n
 Dave:
 Tim: Added some deliverables. Added forfeiting, a win message if the game is completed, replaced buttons with a compact dropdown menu, participated in pair programming.
 Brian:
-Alex:
+Alex: Added unregistration of user, with propagation of game states (username=unregistered user, and other player wins by default). Helped with forfeiting game, and got cancel invites working on both the server and the client. Also added checks for registering a user, ensuring that the email and username are unique.
 **Standup Meeting 22: Sunday Dec. 8th**
 Dave:
 Tim: Assisted in completing deliverables and ran through practice presentation.
