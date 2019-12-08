@@ -126,17 +126,17 @@ Tim: Took Kanban screenshot, began work on fixing multiple game logic bugs.
 Brian: 
 Alex: Updated Terminal.java and Database.java with refactored code (split up methods, renamed variables, added additional error checking, moved methods from Database to Terminal). Started work on view match history API on server side.
 **Standup Meeting 20: Wednesday Dec. 4th**
-Dave:
+Dave:Identified logic bugs, and passed the task of fixing them to Tim while I continued working on front end.
 Tim: Finished fixing game logic bugs, adjusted html code and removed placeholders. Began work on deliverables.
 Brian:
 Alex: Finished view game history on both server and client side. Match history now displays as a table in the History tab of the web app.
 **Standup Meeting 21: Saturday Dec. 7th**
-Dave:
+Dave: Added meaningful headers to the game tab with opponent names, and refactored User tab to have meaningful information, logout, and unregister buttons. Unregister still needs to be implemented however. Did pair programming with team.
 Tim: Added some deliverables. Added forfeiting, a win message if the game is completed, replaced buttons with a compact dropdown menu, participated in pair programming.
 Brian:
 Alex: Added unregistration of user, with propagation of game states (username=unregistered user, and other player wins by default). Helped with forfeiting game, and got cancel invites working on both the server and the client. Also added checks for registering a user, ensuring that the email and username are unique.
 **Standup Meeting 22: Sunday Dec. 8th**
-Dave:
+Dave: Worked on deliverables, Put some time into an invite bug.
 Tim: Assisted in completing deliverables and ran through practice presentation.
 Brian:
 Alex:
