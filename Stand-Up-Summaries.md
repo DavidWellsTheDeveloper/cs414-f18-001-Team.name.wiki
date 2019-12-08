@@ -139,4 +139,4 @@ Alex: Added unregistration of user, with propagation of game states (username=un
 Dave: Worked on deliverables, Put some time into an invite bug.
 Tim: Assisted in completing deliverables and ran through practice presentation.
 Brian: Working on presentation and deliverables, as well as double checking that Selenium tests work on lab machines
-Alex:
+Alex: Worked on presentation and deliverables; slides, traceability link matrix, wiki, merge conflicts. If have time, will try to implement invite refresh upon invite tab click.
