@@ -135,3 +135,8 @@ Dave:
 Tim: Added some deliverables. Added forfeiting, a win message if the game is completed, replaced buttons with a compact dropdown menu, participated in pair programming.
 Brian:
 Alex:
+**Standup Meeting 22: Sunday Dec. 8th**
+Dave:
+Tim: Assisted in completing deliverables and ran through practice presentation.
+Brian:
+Alex:
